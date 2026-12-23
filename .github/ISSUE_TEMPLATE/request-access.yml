@@ -1,0 +1,41 @@
+name: Request access to the code
+description: Ask to see the ClaimTrace source code
+title: "Access request: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This form is public.** To keep your request private, write to frrkh00@gmail.com instead.
+        Please do not post phone numbers, patient data or anything confidential here.
+  - type: input
+    id: who
+    attributes:
+      label: Your name and company
+    validations:
+      required: true
+  - type: dropdown
+    id: why
+    attributes:
+      label: What do you need it for?
+      options:
+        - I am thinking of hiring you
+        - I want to license or buy it
+        - I want a version built for my company
+        - I want to learn from it
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Tell me a little more
+      description: What are you working on, and when do you need an answer?
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Terms
+      options:
+        - label: I understand that access is for evaluation only. I will not use, copy, share or sell the code without a written agreement.
+          required: true
