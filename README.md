@@ -1,8 +1,8 @@
-# ClaimTrace
+# ClaimTrace: Insurance Claim Recovery
 
 Finds the money insurers still owe a medical office, and tells the billing team what to chase first.
 
-<a href="https://github.com/fmn00/claimtrace/issues/new?template=request-access.yml"><img src="docs/request-access.svg" height="44" alt="Request access to the code"></a>
+<a href="https://github.com/fmn00/insurance-claim-recovery/issues/new?template=request-access.yml"><img src="docs/request-access.svg" height="44" alt="Request access to the code"></a>
 
 ![Overview: how much is owed, what is running out, and what keeps happening](docs/overview.png)
 
@@ -61,7 +61,7 @@ CPT codes appear as numbers only. CPT is a trademark of the American Medical Ass
 
 The code is private. I give access to people who ask.
 
-1. [Request access](https://github.com/fmn00/claimtrace/issues/new?template=request-access.yml) and say who you are and what you need it for. The form is public, so if you would rather not say it here, write to [frrkh00@gmail.com](mailto:frrkh00@gmail.com).
+1. [Request access](https://github.com/fmn00/insurance-claim-recovery/issues/new?template=request-access.yml) and say who you are and what you need it for. The form is public, so if you would rather not say it here, write to [frrkh00@gmail.com](mailto:frrkh00@gmail.com).
 2. I read every request myself. If I approve it, you get an invitation to a private copy that you can read and run.
 3. Access is for evaluation. Using it in a product or a business needs a license.
 
